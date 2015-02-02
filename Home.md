@@ -1,5 +1,6 @@
-# Welcome to Arduino Course! 
+# Taller Arduino MADE-BCN 
 
+Introducción
 
 ## Contenidos del Curso
 ###[[Instalación y familiarización con el IDE|Instalación y familiarización con el IDE]]
@@ -16,13 +17,8 @@
 
 [Adafruit Tutorial](http://www.ladyada.net/learn/arduino/)
 
-## Purchasing links
+## Links interesantes:
 [Sparkfun](https://www.sparkfun.com/)
-
 [Adafruit](http://www.adafruit.com/)
-
 [Seeed Studio](http://www.seeedstudio.com/depot/)
-
 [eBay](http://www.ebay.com/)
-
-[Deal Extreme](http://www.dx.com/)
