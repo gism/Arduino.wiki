@@ -2,11 +2,11 @@
 
 ![](http://www.gammon.com.au/images/BL-M12A881.jpg)
 
-**Esquemático:**
+**Esquemático interior matriz:**
 
 <a><img src=http://arduino.cc/en/uploads/Tutorial/LEDmatrix_schem.png align="center"></a>
 
-**Conexiones**
+**Conexiones con el arduino**
 
 Matrix pin no.|Row|Column|Arduino pin number
 :---:|:---:|:---:|:---:
@@ -27,8 +27,19 @@ Matrix pin no.|Row|Column|Arduino pin number
 15|-|7|8
 16|-|8|9
 
+[[ https://importhack.files.wordpress.com/2014/10/unoledmatrix_bb.png | height = 450px ]]
 
-![Esquemático para el display LED](https://importhack.files.wordpress.com/2014/10/unoledmatrix_bb.png)
+**Matriz control**
+
+```C++
+const int row[8] = {
+  2,7,19,5,13,18,12,16 };
+
+const int col[8] = {
+  6,11,10,3,17,4,8,9  };
+```
+
+[[ https://importhack.files.wordpress.com/2015/02/8x8led_matrixpinconnection1.png | height = 400px ]]
 
 
 **Código de test**
