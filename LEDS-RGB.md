@@ -73,3 +73,10 @@ void loop() {
 
 ## Ejercicios usando el Encoder y los Leds:
 
+### Hacer que el arco-iris se mueva con el encoder
+[Solución](https://github.com/gism/Arduino/blob/master/Curso%20post-introduccion/ENCODER_LedsRainbow/ENCODER_LedsRainbow.ino)
+
+### **Ejercicio Bonus:** Hacer que se pueda cambiar el color de cada led individualmente
+[Solución](https://github.com/gism/Arduino/blob/master/Curso%20post-introduccion/ENCODER_LedsPaint/ENCODER_LedsPaint.ino)
+
+[<<< Volver](https://github.com/gism/Arduino/wiki/Curso-post-Introduccion)
