@@ -58,6 +58,8 @@ void loop() {
 }
 ```
 
+# Que significa RGB y HSV?
+![RGB HSV](https://importhack.files.wordpress.com/2015/02/rgb_hsv.png?w=450)
 
 # Ejercicios:
 ### Efecto el coche fantastico:
