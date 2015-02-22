@@ -18,3 +18,5 @@ Utiliza el codigo gray para saber el sentido de giro con sólo dos pins:
 
 ## Ejercicio:
 Hacer que cuente hasta un valor máximo y mínimo.
+
+[<<< Volver](https://github.com/gism/Arduino/wiki/Curso-post-Introduccion)
