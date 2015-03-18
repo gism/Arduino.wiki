@@ -3,6 +3,9 @@
 
     Ten en cuenta de que dependiendo del sistema operativo hay un instalador diferente!
 
-2. [Instala driver](http://www.5v.ru/ch340g.htm)
+2.a [Instala driver](http://www.5v.ru/ch340g.htm)
+
+2.b [Drivers M.Jduino UNO R3](http://www.arduined.eu/ch340-windows-8-driver-download/)
+
 2. Power up! (USB)
 3. Carga el ejemplo Blink
